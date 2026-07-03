@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE / Jupyter
+.idea/
+.vscode/
+.jupyter/
+
+# Caches
+.pytest_cache/
+.coverage
+
+# OS
+.DS_Store
